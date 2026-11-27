@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1100" viewBox="0 0 1440 1100" fill="none">
+  <defs>
+    <linearGradient id="page" x1="0" y1="0" x2="1440" y2="1100" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101A24"/>
+      <stop offset="1" stop-color="#080D11"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="522" y1="124" x2="1268" y2="651" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#253B46"/>
+      <stop offset=".48" stop-color="#17282D"/>
+      <stop offset="1" stop-color="#10171C"/>
+    </linearGradient>
+    <linearGradient id="heroShade" x1="623" y1="444" x2="623" y2="672" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080D11" stop-opacity="0"/>
+      <stop offset="1" stop-color="#080D11" stop-opacity=".95"/>
+    </linearGradient>
+    <linearGradient id="poster1" x1="100" y1="741" x2="280" y2="1019" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#263D46"/>
+      <stop offset="1" stop-color="#A27750"/>
+    </linearGradient>
+    <linearGradient id="poster2" x1="321" y1="741" x2="501" y2="1019" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8C6942"/>
+      <stop offset="1" stop-color="#171619"/>
+    </linearGradient>
+    <linearGradient id="poster3" x1="542" y1="741" x2="722" y2="1019" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6F252D"/>
+      <stop offset="1" stop-color="#101523"/>
+    </linearGradient>
+    <linearGradient id="poster4" x1="763" y1="741" x2="943" y2="1019" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#223B51"/>
+      <stop offset="1" stop-color="#0B1017"/>
+    </linearGradient>
+    <linearGradient id="poster5" x1="984" y1="741" x2="1164" y2="1019" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9B76A"/>
+      <stop offset="1" stop-color="#3B261D"/>
+    </linearGradient>
+    <linearGradient id="poster6" x1="1205" y1="741" x2="1385" y2="1019" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#35664E"/>
+      <stop offset="1" stop-color="#111F22"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="1440" height="1100" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="32"/>
+    </filter>
+  </defs>
+
+  <rect width="1440" height="1100" fill="url(#page)"/>
+  <circle cx="1075" cy="214" r="220" fill="#87BDF3" fill-opacity=".08" filter="url(#shadow)"/>
+  <path d="M0 94H1440" stroke="#FFFFFF" stroke-opacity=".06"/>
+
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="76" y="57" fill="#F5F7FD" font-size="22" font-weight="800" letter-spacing="-.7">TV</text>
+    <text x="107" y="57" fill="#E5DBC3" font-size="22" font-weight="800" letter-spacing="1.1">TRACKER</text>
+    <circle cx="92" cy="50" r="22" stroke="#E5DBC3" stroke-opacity=".28"/>
+
+    <text x="416" y="56" fill="#E5DBC3" font-size="14" font-weight="700">Нүүр</text>
+    <text x="505" y="56" fill="#BCC8CB" font-size="14">Кино</text>
+    <text x="568" y="56" fill="#BCC8CB" font-size="14">Олон ангит</text>
+    <rect x="682" y="34" width="132" height="38" rx="19" fill="#E5DBC3" fill-opacity=".12"/>
+    <text x="701" y="58" fill="#E5DBC3" font-size="13" font-weight="700">IMDb Top 250</text>
+    <text x="836" y="56" fill="#BCC8CB" font-size="14">Миний жагсаалт</text>
+
+    <rect x="1114" y="27" width="218" height="42" rx="21" fill="#FFFFFF" fill-opacity=".06" stroke="#FFFFFF" stroke-opacity=".1"/>
+    <circle cx="1140" cy="48" r="8" stroke="#BCC8CB" stroke-width="1.6"/>
+    <path d="M1146 54L1152 60" stroke="#BCC8CB" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="1162" y="53" fill="#829096" font-size="13">Кино хайх</text>
+    <circle cx="1374" cy="48" r="21" fill="#87BDF3"/>
+    <text x="1368" y="54" fill="#0D1720" font-size="16" font-weight="700">М</text>
+
+    <rect x="56" y="113" width="1328" height="531" rx="24" fill="url(#hero)" stroke="#FFFFFF" stroke-opacity=".08"/>
+    <circle cx="1105" cy="284" r="174" fill="#D7BB78" fill-opacity=".16"/>
+    <circle cx="1105" cy="284" r="115" fill="#E6D6A9" fill-opacity=".1"/>
+    <path d="M775 526C827 434 862 385 902 345C939 308 984 292 1034 292C1091 292 1135 324 1177 377C1219 430 1256 478 1324 525V644H776L775 526Z" fill="#10191B" fill-opacity=".88"/>
+    <path d="M984 377C1001 353 1030 340 1057 340C1088 340 1119 359 1131 389L1150 445H968L984 377Z" fill="#111919"/>
+    <path d="M990 391C1013 373 1040 367 1062 371C1090 375 1110 391 1120 412" stroke="#D8C8A1" stroke-opacity=".42" stroke-width="3"/>
+    <path d="M835 483C864 450 899 433 935 428M1181 456C1220 465 1252 489 1280 523" stroke="#E8D7AE" stroke-opacity=".18" stroke-width="2"/>
+    <rect x="56" y="401" width="1328" height="243" rx="0" fill="url(#heroShade)"/>
+
+    <rect x="88" y="150" width="164" height="30" rx="15" fill="#E5DBC3" fill-opacity=".14" stroke="#E5DBC3" stroke-opacity=".24"/>
+    <circle cx="106" cy="165" r="4" fill="#E5DBC3"/>
+    <text x="119" y="170" fill="#E5DBC3" font-size="11" font-weight="700" letter-spacing="1.3">ОНЦЛОХ БҮТЭЭЛ</text>
+    <text x="89" y="454" fill="#F5F7FD" font-size="48" font-weight="800" letter-spacing="-1.8">Шөнийн амттан</text>
+    <text x="90" y="490" fill="#D1D8D8" font-size="15">Хүүхэлдэйн кино  ·  2026  ·  1 цаг 42 мин</text>
+    <text x="90" y="527" fill="#BAC6C7" font-size="14">Нэгэн шөнийн хөгжилтэй адал явдалд хоёр найзын</text>
+    <text x="90" y="550" fill="#BAC6C7" font-size="14">төлөвлөгөө санаандгүйгээр өөрчлөгдөнө.</text>
+    <rect x="89" y="578" width="141" height="43" rx="22" fill="#E5DBC3"/>
+    <path d="M111 594V605L120 599.5L111 594Z" fill="#11171A"/>
+    <text x="131" y="604" fill="#11171A" font-size="13" font-weight="700">Дэлгэрэнгүй</text>
+    <rect x="241" y="578" width="43" height="43" rx="22" fill="#FFFFFF" fill-opacity=".1" stroke="#FFFFFF" stroke-opacity=".32"/>
+    <path d="M263 590V609M253.5 599.5H272.5" stroke="#F5F7FD" stroke-width="1.7" stroke-linecap="round"/>
+    <circle cx="1306" cy="599" r="18" fill="#FFFFFF" fill-opacity=".12"/>
+    <path d="M1310 590L1301 599L1310 608" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="1350" cy="599" r="18" fill="#FFFFFF" fill-opacity=".12"/>
+    <path d="M1346 590L1355 599L1346 608" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <text x="76" y="695" fill="#F5F7FD" font-size="24" font-weight="750">IMDb Top 250</text>
+    <text x="76" y="720" fill="#829096" font-size="13">IMDb-ийн хамгийн өндөр үнэлгээтэй кинонууд</text>
+    <rect x="1118" y="675" width="132" height="38" rx="19" fill="#FFFFFF" fill-opacity=".06" stroke="#FFFFFF" stroke-opacity=".12"/>
+    <text x="1135" y="699" fill="#D1D8D8" font-size="12">Бүх төрөл</text>
+    <path d="M1226 691L1231 696L1236 691" stroke="#A8B4B8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="1262" y="675" width="132" height="38" rx="19" fill="#FFFFFF" fill-opacity=".06" stroke="#FFFFFF" stroke-opacity=".12"/>
+    <text x="1280" y="699" fill="#D1D8D8" font-size="12">Бүх он</text>
+    <path d="M1370 691L1375 696L1380 691" stroke="#A8B4B8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g>
+      <rect x="76" y="741" width="198" height="276" rx="14" fill="url(#poster1)"/>
+      <path d="M76 939C117 889 147 883 180 912C208 936 236 942 274 917V1017H76V939Z" fill="#172329" fill-opacity=".86"/>
+      <path d="M127 856C131 820 150 799 177 799C205 799 223 820 226 856L237 924H116L127 856Z" fill="#C5A276" fill-opacity=".75"/>
+      <path d="M110 1012H243" stroke="#E3D0A9" stroke-opacity=".55" stroke-width="2"/>
+      <rect x="89" y="755" width="38" height="25" rx="12" fill="#080D11" fill-opacity=".76"/>
+      <text x="98" y="772" fill="#E5DBC3" font-size="11" font-weight="700">#1</text>
+      <text x="76" y="1046" fill="#F5F7FD" font-size="14" font-weight="650">The Shawshank Redemption</text>
+      <text x="76" y="1069" fill="#98A6AA" font-size="12">★ 9.3  ·  1994</text>
+    </g>
+    <g>
+      <rect x="297" y="741" width="198" height="276" rx="14" fill="url(#poster2)"/>
+      <circle cx="396" cy="844" r="54" fill="#D2AA63" fill-opacity=".48"/>
+      <path d="M332 1017V934C332 887 359 858 396 858C433 858 460 887 460 934V1017H332Z" fill="#0C1013" fill-opacity=".92"/>
+      <path d="M367 862C369 832 380 817 397 817C414 817 426 832 427 862" stroke="#E3C47C" stroke-opacity=".62" stroke-width="4"/>
+      <rect x="310" y="755" width="38" height="25" rx="12" fill="#080D11" fill-opacity=".76"/>
+      <text x="319" y="772" fill="#E5DBC3" font-size="11" font-weight="700">#2</text>
+      <text x="297" y="1046" fill="#F5F7FD" font-size="14" font-weight="650">The Godfather</text>
+      <text x="297" y="1069" fill="#98A6AA" font-size="12">★ 9.2  ·  1972</text>
+    </g>
+    <g>
+      <rect x="518" y="741" width="198" height="276" rx="14" fill="url(#poster3)"/>
+      <path d="M518 924L565 865L591 893L640 814L716 923V1017H518V924Z" fill="#171C28" fill-opacity=".92"/>
+      <path d="M588 923C591 862 612 829 647 829C682 829 701 864 704 923H588Z" fill="#11151B"/>
+      <path d="M622 830C623 803 634 790 648 790C664 790 674 804 674 831" stroke="#D9B67D" stroke-opacity=".68" stroke-width="3"/>
+      <path d="M613 878H684" stroke="#B14B4F" stroke-opacity=".8" stroke-width="4"/>
+      <rect x="531" y="755" width="38" height="25" rx="12" fill="#080D11" fill-opacity=".76"/>
+      <text x="540" y="772" fill="#E5DBC3" font-size="11" font-weight="700">#3</text>
+      <text x="518" y="1046" fill="#F5F7FD" font-size="14" font-weight="650">The Dark Knight</text>
+      <text x="518" y="1069" fill="#98A6AA" font-size="12">★ 9.1  ·  2008</text>
+    </g>
+    <g>
+      <rect x="739" y="741" width="198" height="276" rx="14" fill="url(#poster4)"/>
+      <circle cx="839" cy="862" r="52" fill="#DCE2E2" fill-opacity=".73"/>
+      <circle cx="839" cy="862" r="41" fill="#22364A"/>
+      <path d="M739 947C784 908 843 917 886 938C908 949 923 954 937 953V1017H739V947Z" fill="#101722"/>
+      <path d="M802 920L840 868L879 920" stroke="#CAD3D0" stroke-opacity=".68" stroke-width="3"/>
+      <rect x="752" y="755" width="38" height="25" rx="12" fill="#080D11" fill-opacity=".76"/>
+      <text x="761" y="772" fill="#E5DBC3" font-size="11" font-weight="700">#4</text>
+      <text x="739" y="1046" fill="#F5F7FD" font-size="14" font-weight="650">The Godfather Part II</text>
+      <text x="739" y="1069" fill="#98A6AA" font-size="12">★ 9.0  ·  1974</text>
+    </g>
+    <g>
+      <rect x="960" y="741" width="198" height="276" rx="14" fill="url(#poster5)"/>
+      <circle cx="1059" cy="856" r="51" fill="#F0D18B" fill-opacity=".68"/>
+      <path d="M960 938C1003 921 1045 920 1083 940C1116 957 1138 961 1158 950V1017H960V938Z" fill="#241C18"/>
+      <path d="M1059 920V829M1023 865L1059 829L1095 865" stroke="#61402B" stroke-opacity=".8" stroke-width="4"/>
+      <rect x="973" y="755" width="38" height="25" rx="12" fill="#080D11" fill-opacity=".76"/>
+      <text x="982" y="772" fill="#E5DBC3" font-size="11" font-weight="700">#5</text>
+      <text x="960" y="1046" fill="#F5F7FD" font-size="14" font-weight="650">The Return of the King</text>
+      <text x="960" y="1069" fill="#98A6AA" font-size="12">★ 9.0  ·  2003</text>
+    </g>
+    <g>
+      <rect x="1181" y="741" width="198" height="276" rx="14" fill="url(#poster6)"/>
+      <circle cx="1280" cy="854" r="58" fill="#D8C591" fill-opacity=".48"/>
+      <path d="M1181 920C1210 886 1247 877 1280 885C1320 895 1348 926 1379 914V1017H1181V920Z" fill="#101B1D"/>
+      <path d="M1237 914C1241 876 1258 856 1281 856C1304 856 1321 877 1324 914" stroke="#B7C7A0" stroke-opacity=".7" stroke-width="4"/>
+      <path d="M1210 954H1351M1228 975H1335" stroke="#799A7C" stroke-opacity=".48" stroke-width="2"/>
+      <rect x="1194" y="755" width="38" height="25" rx="12" fill="#080D11" fill-opacity=".76"/>
+      <text x="1203" y="772" fill="#E5DBC3" font-size="11" font-weight="700">#6</text>
+      <text x="1181" y="1046" fill="#F5F7FD" font-size="14" font-weight="650">12 Angry Men</text>
+      <text x="1181" y="1069" fill="#98A6AA" font-size="12">★ 9.0  ·  1957</text>
+    </g>
+  </g>
+</svg>
